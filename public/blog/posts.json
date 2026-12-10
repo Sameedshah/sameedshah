@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "post-quantum-cryptography-migration-plan-engineering-teams",
+    "title": "Post-quantum cryptography: a migration plan your team can start this quarter",
+    "description": "Separate post-quantum capability from what your TLS and SSH connections negotiate, see why certificates lag, and start a PQC checklist this quarter.",
+    "date": "2026-12-10",
+    "tags": [
+      "Post-Quantum Cryptography",
+      "Security",
+      "Engineering Leadership",
+      "TLS",
+      "Migration"
+    ]
+  }
+]
