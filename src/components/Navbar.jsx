@@ -16,11 +16,15 @@ export function HoverLink({ children, ...rest }) {
   );
 }
 
+// `target` scrolls within the page; `href` leaves the SPA (the blog is static HTML in /public/blog).
 const LINKS = [
   { label: 'ABOUT', target: '#about' },
   { label: 'WORK', target: '#work' },
+  { label: 'WRITING', href: '/blog/' },
   { label: 'CONTACT', target: '#contact' },
 ];
+
+const go = (l) => (l.href ? window.location.assign(l.href) : scrollToSection(l.target));
 
 export default function Navbar() {
   return (
@@ -39,7 +43,7 @@ export default function Navbar() {
 
       <ul>
         {LINKS.map((l) => (
-          <li key={l.label} data-cursor="disable" onClick={() => scrollToSection(l.target)}>
+          <li key={l.label} data-cursor="disable" onClick={() => go(l)}>
             <HoverLink>{l.label}</HoverLink>
           </li>
         ))}
